@@ -59,6 +59,68 @@ footer img{width:80px}
 @media(min-width:900px){.hero{padding-top:65px;padding-bottom:55px}.menu-content{gap:18px}.category{padding:28px 30px 30px}.item{min-height:58px}.item-name{font-size:15px}.item-price{font-size:18px}}
 @media(max-width:650px){.shell{width:calc(100% - 28px)}header{height:72px}.logo{width:122px}.hero{padding:36px 0 34px}.hero-logo{width:min(330px,82vw);margin-top:25px}.category-nav{justify-content:flex-start;margin-right:-14px;padding-right:14px}.category-nav a{padding:10px 14px;font-size:9px}.menu-content{padding:18px 0 52px;grid-template-columns:1fr;gap:12px}.category{padding:21px 19px 22px;border-radius:21px}.category h2{font-size:47px}.item{min-height:52px}.item-name{font-size:13px}.item-price{font-size:16px}footer{font-size:7px}footer img{width:65px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* LURK illustrated editorial menu */
+:root{--bg:#fff0df;--panel:#fff8ed;--ink:#103b2a;--orange:#ed4b1b;--softline:#d8b99a}
+body{background-color:var(--bg);background-image:radial-gradient(ellipse at -5% 8%,rgba(237,75,27,.16) 0 8%,transparent 8.2%),radial-gradient(ellipse at 105% 52%,rgba(237,75,27,.13) 0 7%,transparent 7.2%)}
+header{border:0;height:62px}.logo{width:0;height:0;opacity:0}
+.hero{padding:22px 0 24px}.hero .kicker{font-size:11px;font-weight:700;letter-spacing:.22em}
+.hero-logo{width:min(340px,68vw);margin:8px auto 12px}
+.hero .kicker:last-child{font-size:19px;letter-spacing:.13em;padding:10px 32px!important;box-shadow:0 4px 0 #b93814}
+.nav-wrap{border:0;background:rgba(255,240,223,.94);top:0}
+.category-nav{gap:9px;padding:12px 0 16px}
+.category-nav a{border:1.5px solid var(--ink);border-radius:999px;padding:11px 18px;font-size:12px;background:transparent;box-shadow:none}
+.category-nav a:first-child,.category-nav a[aria-current="true"]{background:var(--ink);color:#fff5e9}
+.menu-tools{display:flex;justify-content:center;padding:12px 0 2px}
+.menu-search{width:min(540px,100%);border:1.5px solid #bda58b;border-radius:999px;background:#fff8ed;padding:14px 20px;font:600 14px var(--sans);color:var(--ink);outline:none;box-shadow:0 3px 0 rgba(16,59,42,.07)}
+.menu-search:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(237,75,27,.12)}
+.menu-search::placeholder{color:#8d897b}
+.menu-content{padding:18px 0 66px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;align-items:stretch}
+.category{grid-column:span 6;padding:23px 24px 24px;border:1.5px solid #d5b99b;border-radius:25px;background:#fff8ed;min-width:0;box-shadow:0 5px 0 rgba(16,59,42,.035)}
+.category:nth-child(1){grid-column:span 7;grid-row:span 2}
+.category:nth-child(2){grid-column:span 5;background:var(--orange);border-color:var(--orange);color:#fff5e9}
+.category:nth-child(3){grid-column:span 5}
+.category:nth-child(4){grid-column:span 7;background:var(--ink);border-color:var(--ink);color:#fff5e9}
+.category:nth-child(5){grid-column:span 5}
+.category:nth-child(6){grid-column:span 7}
+.category:nth-child(2) .category-index,.category:nth-child(2) .category-aside,.category:nth-child(4) .category-index,.category:nth-child(4) .category-aside{color:#ffe1c7}
+.category:nth-child(2) .item,.category:nth-child(4) .item{border-bottom-color:rgba(255,245,225,.28)}
+.category:nth-child(2) .item-price,.category:nth-child(4) .item-price{color:#fff16b;background:rgba(255,255,255,.14)}
+.category-head{min-height:66px;align-items:center;margin-bottom:20px}
+.category-head:after{width:112px;height:6px;bottom:-8px;transform:rotate(-3deg)}
+.category h2{font-size:clamp(42px,5vw,65px);letter-spacing:-.02em}
+.category h2 em{color:var(--orange)}
+.category:nth-child(2) h2 em,.category:nth-child(4) h2 em{color:#ffc36d}
+.category-aside{font-size:8px;line-height:1.6}
+.items{position:relative}
+.item{min-height:52px;padding:10px 2px;border-bottom:1px dashed rgba(16,59,42,.2);cursor:default}
+.item-name{font-size:15px;font-weight:900}
+.item-price{font-size:17px;padding:4px 10px;background:#f8e5d2;color:var(--orange)}
+.category:nth-child(2) .item-price,.category:nth-child(4) .item-price{color:#fff16b}
+.item:hover{padding-left:9px}
+.item[hidden]{display:none}
+.empty-state{display:none;padding:24px 4px;color:var(--muted);font-size:13px}
+.category.no-results .empty-state{display:block}
+.category.no-results .category-head{opacity:.45}
+.doodle{width:74px;height:62px;flex:0 0 auto;color:var(--ink);margin-left:12px}
+.doodle svg{width:100%;height:100%;overflow:visible}
+.category:nth-child(2) .doodle,.category:nth-child(4) .doodle{color:#fff4df}
+.doodle path,.doodle ellipse,.doodle line,.doodle circle{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.category-head>div:first-child{min-width:0}
+.category-head{display:flex}
+.category-index{font-size:8px}
+footer{border-color:#d5b99b}
+@media(max-width:760px){
+ .hero{padding:20px 0 22px}.hero-logo{width:min(280px,70vw)}
+ .category-nav{justify-content:flex-start;margin-right:-14px;padding-right:14px}
+ .category-nav a{padding:10px 15px;font-size:11px}
+ .menu-content{grid-template-columns:1fr;gap:12px;padding-top:14px}
+ .category,.category:nth-child(n){grid-column:1;grid-row:auto;padding:21px 20px 22px}
+ .category:nth-child(1){grid-row:auto}
+ .category h2{font-size:48px}
+ .doodle{width:62px;height:54px}
+ .item-name{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -77,7 +139,7 @@ footer img{width:80px}
 <a href="#kahve">KAHVE ↘</a><a href="#matcha">MATCHA ↘</a><a href="#cay">ÇAY ↘</a><a href="#signature">SIGNATURE ↘</a><a href="#soft">SOFT DRINKS ↘</a><a href="#ekstra">EKSTRA ↘</a>
 </nav></div>
 <main class="shell menu-content">
-<section class="category" id="kahve"><div class="category-head"><div><span class="category-index">01 / THE DAILY CUP</span><h2>Kahve<em>.</em></h2></div><span class="category-aside">COFFEE<br>CLASSICS</span></div><div class="items">
+<section class="category" id="kahve"><div class="category-head"><div><span class="category-index">01 / THE DAILY CUP</span><h2>Kahve<em>.</em></h2></div><span class="category-aside">COFFEE<br>CLASSICS</span></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M17 28h57l-5 37H26z"/><path d="M74 36c27-8 27 27 0 24"/><path d="M33 18c-7-8 8-11 2-18M52 18c-7-8 8-11 2-18"/></svg></div><div class="items">
 <div class="item"><span class="item-name">Sigaralık Filtre</span><span class="item-price">50 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Filter Coffee</span><span class="item-price">180 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Americano</span><span class="item-price">200 <small>TL</small></span></div>
@@ -90,35 +152,64 @@ footer img{width:80px}
 <div class="item"><span class="item-name">Cappuccino</span><span class="item-price">220 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Turkish Coffee</span><span class="item-price">100 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Fındıklı Dibek</span><span class="item-price">100 <small>TL</small></span></div>
-</div></section>
-<section class="category" id="matcha"><div class="category-head"><div><span class="category-index">02 / THE GREEN SIDE</span><h2>Matcha<em>.</em></h2></div><span class="category-aside">A LITTLE<br>GREEN MAGIC</span></div><div class="items">
+</div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
+<section class="category" id="matcha"><div class="category-head"><div><span class="category-index">02 / THE GREEN SIDE</span><h2>Matcha<em>.</em></h2></div><span class="category-aside">A LITTLE<br>GREEN MAGIC</span></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M18 27h58l-7 42H26z"/><path d="M76 34c22-8 24 25 0 25"/><path d="M35 20c0-12 20-12 20 0"/><path d="M43 38l-5 9m18-9 5 9"/></svg></div><div class="items">
 <div class="item"><span class="item-name">Pure Matcha</span><span class="item-price">285 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Strawberry Matcha</span><span class="item-price">310 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Berry Matcha</span><span class="item-price">310 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Vanilla Matcha</span><span class="item-price">310 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Apple Cinnamon</span><span class="item-price">310 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Creme Brulee Matcha</span><span class="item-price">280 <small>TL</small></span></div>
-</div></section>
-<section class="category" id="cay"><div class="category-head"><div><span class="category-index">03 / SLOW DOWN</span><h2>Çay<em>.</em></h2></div><span class="category-aside">TEA TIME</span></div><div class="items">
+</div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
+<section class="category" id="cay"><div class="category-head"><div><span class="category-index">03 / SLOW DOWN</span><h2>Çay<em>.</em></h2></div><span class="category-aside">TEA TIME</span></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M28 18c-8 16-12 24-12 34a34 34 0 0 0 68 0c0-10-4-18-12-34z"/><path d="M38 48c5 7 19 7 24 0"/><path d="M48 36v5m12-5v5"/></svg></div><div class="items">
 <div class="item"><span class="item-name">Siyah Çay</span><span class="item-price">50 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Bitki Çayı</span><span class="item-price">180 <small>TL</small></span></div>
-</div></section>
-<section class="category" id="signature"><div class="category-head"><div><span class="category-index">04 / SOMETHING ELSE</span><h2>Signature <em>Drinks.</em></h2></div><span class="category-aside">LURK<br>FAVOURITES</span></div><div class="items">
+</div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
+<section class="category" id="signature"><div class="category-head"><div><span class="category-index">04 / SOMETHING ELSE</span><h2>Signature <em>Drinks.</em></h2></div><span class="category-aside">LURK<br>FAVOURITES</span></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M18 26h56l-6 43H25z"/><path d="M74 34c25-8 26 25 0 24"/><path d="M34 18l-7-9m27 8 4-12m14 16 10-8"/><path d="M37 45c7-7 18-7 25 0"/></svg></div><div class="items">
 <div class="item"><span class="item-name">Baileys Matcha</span><span class="item-price">340 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Sıcak Çikolata</span><span class="item-price">220 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Salep</span><span class="item-price">200 <small>TL</small></span></div>
-</div></section>
-<section class="category" id="soft"><div class="category-head"><div><span class="category-index">05 / KEEP IT COOL</span><h2>Soft Drinks<em>.</em></h2></div><span class="category-aside">FRESH &<br>REFRESHING</span></div><div class="items">
+</div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
+<section class="category" id="soft"><div class="category-head"><div><span class="category-index">05 / KEEP IT COOL</span><h2>Soft Drinks<em>.</em></h2></div><span class="category-aside">FRESH &<br>REFRESHING</span></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M25 17h50l-6 54H31z"/><path d="M75 29c20-7 20 21 0 22"/><path d="M39 7l-4-5m27 6 4-6"/><path d="M43 38l-4 7m20-7 4 7"/></svg></div><div class="items">
 <div class="item"><span class="item-name">Ice Tea</span><span class="item-price">220 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Soda</span><span class="item-price">100 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Churchill</span><span class="item-price">130 <small>TL</small></span></div>
-</div></section>
-<section class="category" id="ekstra"><div class="category-head"><div><span class="category-index">06 / MAKE IT YOURS</span><h2>Ekstra<em>.</em></h2></div><span class="category-aside">LITTLE<br>EXTRAS</span></div><div class="items">
+</div><p class="empty-state">Bu aramayla eşleşen ürün yok.</p></section>
+<section class="category" id="ekstra"><div class="category-head"><div><span class="category-index">06 / MAKE IT YOURS</span><h2>Ekstra<em>.</em></h2></div><span class="category-aside">LITTLE<br>EXTRAS</span></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M19 25h58l-6 44H26z"/><path d="M77 33c22-7 22 25 0 24"/><path d="M36 16l-5-9m24 9 3-11m13 16 9-8"/></svg></div><div class="items">
 <div class="item"><span class="item-name">+ Ice</span><span class="item-price">20 <small>TL</small></span></div>
 <div class="item"><span class="item-name">+ Espresso</span><span class="item-price">50 <small>TL</small></span></div>
 <div class="item"><span class="item-name">+ Vegan Milk</span><span class="item-price">70 <small>TL</small></span></div>
 <div class="item"><span class="item-name">Servis</span><span class="item-price">200 <small>TL</small></span></div>
-</div><p class="note">TÜM FİYATLAR TÜRK LİRASI CİNSİNDENDİR.</p></section>
+</div><p class="empty-state">Bu aramayla eşleşen ürün yok.</p><p class="note">TÜM FİYATLAR TÜRK LİRASI CİNSİNDENDİR.</p></section>
 </main>
 <footer class="shell"><a href="/"><img src="/assets/lurk-logo.svg" alt="LURK."></a><span>MATCHA · COFFEE · GOOD MEMORIES</span><span>SEE YOU AT LURK.</span></footer>
-</body></html>
+
+<script>
+(function(){
+ const search=document.getElementById('menuSearch');
+ const items=[...document.querySelectorAll('.item')];
+ const sections=[...document.querySelectorAll('.category')];
+ const links=[...document.querySelectorAll('.category-nav a')];
+ search.addEventListener('input',function(){
+  const q=this.value.trim().toLocaleLowerCase('tr');
+  sections.forEach(section=>{
+   let visible=0;
+   section.querySelectorAll('.item').forEach(item=>{
+    const match=item.textContent.toLocaleLowerCase('tr').includes(q);
+    item.hidden=!match;if(match)visible++;
+   });
+   section.classList.toggle('no-results',!!q&&visible===0);
+   section.style.display=q&&visible===0?'none':'';
+  });
+ });
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    links.forEach(link=>link.setAttribute('aria-current',link.hash==='#'+entry.target.id?'true':'false'));
+   }
+  });
+ },{rootMargin:'-25% 0px -65% 0px'});
+ sections.forEach(section=>observer.observe(section));
+ links.forEach(link=>link.addEventListener('click',()=>{search.value='';search.dispatchEvent(new Event('input'));}));
+})();
+</script></body></html>
