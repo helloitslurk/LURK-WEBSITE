@@ -323,7 +323,7 @@ footer{border-color:rgba(243,241,215,.3)!important}
 </div>
 <div class="nav-wrap"><nav class="category-nav shell" aria-label="Menü kategorileri">
 <a href="#matcha">MATCHA</a><a href="#kahve">COFFEE</a><a href="#cay">TEA</a><a href="#soft">SOFT</a><a href="#ekstra">EXTRAS</a>
-</nav><div class="menu-tools shell"><input class="menu-search" id="menuSearch" type="search" placeholder="Ne içmek istersin?  Örn. matcha, latte..." aria-label="Menüde ürün ara"></div></div>
+</nav></div>
 <main class="shell menu-content">
 
 <section class="category" id="matcha"><div class="category-head"><div><h2>Matcha<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M18 27h58l-7 42H26z"/><path d="M76 34c22-8 24 25 0 25"/><path d="M35 20c0-12 20-12 20 0"/><path d="M43 38l-5 9m18-9 5 9"/></svg></div><div class="items">
@@ -374,22 +374,8 @@ footer{border-color:rgba(243,241,215,.3)!important}
 
 <script>
 (function(){
- const search=document.getElementById('menuSearch');
- const items=[...document.querySelectorAll('.item')];
  const sections=[...document.querySelectorAll('.category')];
  const links=[...document.querySelectorAll('.category-nav a')];
- search.addEventListener('input',function(){
-  const q=this.value.trim().toLocaleLowerCase('tr');
-  sections.forEach(section=>{
-   let visible=0;
-   section.querySelectorAll('.item').forEach(item=>{
-    const match=item.textContent.toLocaleLowerCase('tr').includes(q);
-    item.hidden=!match;if(match)visible++;
-   });
-   section.classList.toggle('no-results',!!q&&visible===0);
-   section.style.display=q&&visible===0?'none':'';
-  });
- });
  const observer=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
    if(entry.isIntersecting){
@@ -398,6 +384,5 @@ footer{border-color:rgba(243,241,215,.3)!important}
   });
  },{rootMargin:'-25% 0px -65% 0px'});
  sections.forEach(section=>observer.observe(section));
- links.forEach(link=>link.addEventListener('click',()=>{search.value='';search.dispatchEvent(new Event('input'));}));
 })();
 </script></body></html>
