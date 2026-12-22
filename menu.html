@@ -411,6 +411,41 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 }
 
 
+
+/* Hero logo: bold LURK orange brush signature */
+.hero-logo-wrap{
+  position:relative;
+  isolation:isolate;
+  width:fit-content;
+  max-width:100%;
+  margin:4px auto 10px;
+  padding:12px 5px;
+}
+.hero-logo-wrap:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:-5%;
+  right:-4%;
+  top:48%;
+  height:43%;
+  background:var(--orange);
+  transform:rotate(-2.5deg);
+  clip-path:polygon(0 18%,8% 8%,19% 15%,31% 3%,43% 13%,56% 1%,68% 12%,81% 3%,92% 11%,100% 6%,97% 83%,87% 94%,74% 84%,61% 98%,47% 87%,34% 97%,20% 86%,8% 94%,1% 78%);
+}
+.hero-logo{
+  position:relative;
+  display:block;
+  width:min(360px,76vw);
+  height:auto;
+  margin:0;
+  filter:drop-shadow(0 2px 0 rgba(16,59,42,.08));
+}
+@media(max-width:650px){
+  .hero-logo-wrap{padding:10px 3px}
+  .hero-logo{width:min(330px,82vw)}
+}
+
 </style>
 </head>
 <body>
@@ -419,7 +454,7 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
   <header><a href="/" aria-label="LURK ana sayfa"><img class="logo" src="/assets/lurk-logo.svg" alt="LURK."></a></header>
   <main>
     <section class="hero">
-      <img class="hero-logo" src="/assets/lurk-logo.svg" alt="LURK.">
+      <div class="hero-logo-wrap"><img class="hero-logo" src="/assets/lurk-logo.svg" alt="LURK."></div>
       
     </section>
   </main>
