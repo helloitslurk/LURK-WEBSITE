@@ -352,6 +352,33 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
   z-index:1;
 }
 .category h2 em{position:relative;z-index:1}
+
+/* Small orange brush strokes behind every price */
+.item-price{
+  position:relative!important;
+  display:inline-block!important;
+  isolation:isolate;
+  z-index:0;
+  padding:0 .12em!important;
+  white-space:nowrap;
+}
+.item-price::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:-.10em;
+  right:-.10em;
+  top:48%;
+  height:58%;
+  background:#ed4b1b!important;
+  opacity:1!important;
+  transform:rotate(-2deg);
+  clip-path:polygon(0 24%,9% 12%,22% 18%,36% 5%,51% 16%,66% 4%,80% 14%,93% 8%,100% 22%,97% 78%,85% 88%,70% 79%,54% 95%,39% 83%,23% 92%,9% 80%,1% 89%);
+}
+.item-price,.item-price small{
+  color:#fff4df!important;
+}
+
 </style>
 </head>
 <body>
