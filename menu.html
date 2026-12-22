@@ -298,6 +298,16 @@ footer{border-color:rgba(243,241,215,.3)!important}
  .category-nav a{font-size:19px!important}
 }
 
+
+/* Align category text navigation to the page's left edge */
+.category-nav{
+  justify-content:flex-start!important;
+  text-align:left!important;
+}
+@media(max-width:760px){
+ .category-nav{justify-content:flex-start!important}
+}
+
 </style>
 </head>
 <body>
@@ -312,7 +322,7 @@ footer{border-color:rgba(243,241,215,.3)!important}
   </main>
 </div>
 <div class="nav-wrap"><nav class="category-nav shell" aria-label="Menü kategorileri">
-<a href="#kahve">KAHVE ↘</a><a href="#matcha">MATCHA ↘</a><a href="#cay">ÇAY ↘</a><a href="#signature">SIGNATURE ↘</a><a href="#soft">SOFT DRINKS ↘</a><a href="#ekstra">EKSTRA ↘</a>
+<a href="#kahve">KAHVE</a><a href="#matcha">MATCHA</a><a href="#cay">ÇAY</a><a href="#signature">SIGNATURE</a><a href="#soft">SOFT DRINKS</a><a href="#ekstra">EKSTRA</a>
 </nav><div class="menu-tools shell"><input class="menu-search" id="menuSearch" type="search" placeholder="Ne içmek istersin?  Örn. matcha, latte..." aria-label="Menüde ürün ara"></div></div>
 <main class="shell menu-content">
 <section class="category" id="kahve"><div class="category-head"><div><h2>Kahve<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M17 28h57l-5 37H26z"/><path d="M74 36c27-8 27 27 0 24"/><path d="M33 18c-7-8 8-11 2-18M52 18c-7-8 8-11 2-18"/></svg></div><div class="items">
