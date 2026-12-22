@@ -412,40 +412,6 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 
 
 
-/* Hero logo: bold LURK orange brush signature */
-.hero-logo-wrap{
-  position:relative;
-  isolation:isolate;
-  width:fit-content;
-  max-width:100%;
-  margin:34px auto 10px;
-  padding:12px 5px;
-}
-.hero-logo-wrap:before{
-  content:"";
-  position:absolute;
-  z-index:-1;
-  left:-7%;
-  right:-7%;
-  top:7%;
-  height:86%;
-  background:var(--orange);
-  transform:rotate(-2deg);
-  clip-path:polygon(0 13%,7% 7%,15% 10%,23% 3%,31% 8%,40% 2%,49% 7%,58% 1%,67% 7%,76% 2%,85% 8%,94% 3%,100% 9%,98% 89%,91% 95%,82% 90%,73% 98%,64% 91%,54% 97%,45% 91%,35% 98%,26% 91%,16% 97%,7% 90%,1% 95%);
-}
-.hero-logo{
-  position:relative;
-  display:block;
-  width:min(360px,76vw);
-  height:auto;
-  margin:0;
-  filter:drop-shadow(0 2px 0 rgba(16,59,42,.08));
-}
-@media(max-width:650px){
-  .hero-logo-wrap{padding:10px 3px}
-  .hero-logo{width:min(330px,82vw)}
-}
-
 </style>
 </head>
 <body>
