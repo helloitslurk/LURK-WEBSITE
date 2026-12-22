@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f2eadb">
+  <meta name="description" content="LURK yılbaşı özel menüsü.">
+  <title>LURK · Yılbaşı Menüsü</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 28px 16px;
+      color: #f5eddf;
+      background: #20352b;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .poster {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      width: min(100%, 560px);
+      min-height: 720px;
+      padding: 34px 28px 38px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border: 1px solid rgba(245,237,223,.35);
+      outline: 1px solid rgba(245,237,223,.18);
+      outline-offset: -9px;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(239,101,59,.18), transparent 48%),
+        #20352b;
+    }
+    .ornament { position:absolute; z-index:-1; width:210px; height:210px; opacity:.22; }
+    .ornament.top { top:-38px; left:-58px; transform:rotate(-20deg); }
+    .ornament.bottom { bottom:-48px; right:-58px; transform:rotate(160deg); }
+    .eyebrow { margin: 10px 0 22px; color:#e9a17e; font-size:11px; font-weight:700; letter-spacing:.28em; }
+    .logo { width: min(180px, 52vw); height:auto; filter: invert(1); margin: 4px auto 34px; }
+    .rule { width:52px; height:2px; background:#ef653b; margin:0 auto 24px; }
+    h1 { margin:0; max-width:430px; font-family:Georgia, 'Times New Roman', serif; font-size:clamp(39px, 10vw, 62px); line-height:.98; font-weight:400; letter-spacing:-.045em; }
+    h1 span { display:block; color:#ef8b63; font-style:italic; }
+    .subtitle { margin:20px 0 34px; color:#d7d5c8; font-size:12px; letter-spacing:.19em; text-transform:uppercase; }
+    .items { width:100%; max-width:390px; display:grid; gap:0; }
+    .item { padding:22px 8px 20px; border-top:1px solid rgba(245,237,223,.27); }
+    .item:last-child { border-bottom:1px solid rgba(245,237,223,.27); }
+    .name { margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:clamp(23px, 6vw, 29px); letter-spacing:.01em; }
+    .price { margin:10px 0 0; color:#ef8b63; font-size:21px; font-weight:800; letter-spacing:.04em; }
+    .footer { margin-top:auto; padding-top:40px; color:#d7d5c8; font-size:10px; letter-spacing:.24em; }
+    @media (max-width:380px) { .poster { min-height:680px; padding:28px 20px; } }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <svg class="ornament top" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#e9a17e" stroke-width="1.5"><path d="M20 180 Q80 110 170 20 M38 150l-20-4m37-20-3-22m24 2 20-18m-2 42 24-9m-59 53-23 4m83-95 2-25m15 5 20-10"/><circle cx="38" cy="150" r="4"/><circle cx="72" cy="110" r="3"/><circle cx="116" cy="77" r="4"/><circle cx="153" cy="36" r="3"/></g></svg>
+    <svg class="ornament bottom" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#e9a17e" stroke-width="1.5"><path d="M20 180 Q80 110 170 20 M38 150l-20-4m37-20-3-22m24 2 20-18m-2 42 24-9m-59 53-23 4m83-95 2-25m15 5 20-10"/><circle cx="38" cy="150" r="4"/><circle cx="72" cy="110" r="3"/><circle cx="116" cy="77" r="4"/><circle cx="153" cy="36" r="3"/></g></svg>
+    <p class="eyebrow">SEASONAL SPECIAL</p>
+    <img class="logo" src="/assets/lurk-logo.svg" alt="LURK.">
+    <div class="rule"></div>
+    <h1>Yılbaşı <span>Menüsü</span></h1>
+    <p class="subtitle">LURK’ta yeni yıl lezzetleri</p>
+    <section class="items" aria-label="Yılbaşı menüsü ve fiyatları">
+      <article class="item">
+        <h2 class="name">Sıcak Şarap</h2>
+        <p class="price">250₺</p>
+      </article>
+      <article class="item">
+        <h2 class="name">2 Taco + Bira</h2>
+        <p class="price">750₺</p>
+      </article>
+    </section>
+    <p class="footer">LURK · BEŞİKTAŞ</p>
+  </main>
+</body>
+</html>
