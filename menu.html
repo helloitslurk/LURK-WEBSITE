@@ -328,26 +328,30 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 /* Orange brush stroke behind category titles */
 .category h2{
   position:relative!important;
-  display:inline-block!important;
+  display:block!important;
   isolation:isolate;
-  padding:0 .08em!important;
-  z-index:0;
+  width:max-content;
+  max-width:100%;
+  padding:0!important;
 }
 .category h2::before{
   content:"";
   position:absolute;
-  z-index:-1;
-  left:-.10em;
+  z-index:0;
+  left:-.12em;
   right:-.12em;
-  top:48%;
-  height:43%;
-  background:var(--orange);
-  opacity:.96;
+  top:52%;
+  height:46%;
+  background:#ed4b1b!important;
+  opacity:1!important;
   transform:rotate(-2deg);
-  clip-path:polygon(1% 23%,7% 12%,19% 17%,31% 7%,46% 14%,59% 5%,73% 15%,88% 8%,100% 20%,97% 78%,86% 87%,70% 79%,55% 94%,39% 83%,24% 91%,10% 80%,0 88%);
+  clip-path:polygon(0 25%,8% 13%,20% 18%,33% 5%,47% 15%,61% 4%,75% 14%,89% 8%,100% 19%,97% 78%,86% 88%,71% 79%,56% 95%,40% 83%,24% 92%,10% 80%,1% 89%);
+}
+.category h2 .heading-label{
+  position:relative;
+  z-index:1;
 }
 .category h2 em{position:relative;z-index:1}
-
 </style>
 </head>
 <body>
@@ -366,7 +370,7 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 </nav></div>
 <main class="shell menu-content">
 
-<section class="category" id="matcha"><div class="category-head"><div><h2>Matcha<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M18 27h58l-7 42H26z"/><path d="M76 34c22-8 24 25 0 25"/><path d="M35 20c0-12 20-12 20 0"/><path d="M43 38l-5 9m18-9 5 9"/></svg></div><div class="items">
+<section class="category" id="matcha"><div class="category-head"><div><h2><span class="heading-label">Matcha<em>.</em></span></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M18 27h58l-7 42H26z"/><path d="M76 34c22-8 24 25 0 25"/><path d="M35 20c0-12 20-12 20 0"/><path d="M43 38l-5 9m18-9 5 9"/></svg></div><div class="items">
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M18 25h53l-5 34H25z"/><path d="M71 31c24-7 25 23 0 21"/><path d="M34 16c-7-8 8-10 2-16m19 16c-7-8 8-10 2-16"/><path d="M27 62h42"/></svg></div><div class="item-meta"><span class="item-name">Pure Matcha Latte</span><span class="item-price">285 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M27 17h45l-5 46H32z"/><path d="M72 27c19-5 20 20 0 20"/><path d="M38 8l-5-5m24 6 5-6"/><path d="M39 37h21"/></svg></div><div class="item-meta"><span class="item-name">Vanilla Matcha Latte</span><span class="item-price">310 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M24 18h48l-6 45H30z"/><path d="M72 27c20-5 21 21 0 20"/><path d="M29 30h39"/><path d="M39 10l-5-6m22 7 4-7"/><path d="M36 42c9 6 20 6 28 0"/></svg></div><div class="item-meta"><span class="item-name">Strawberry Matcha Latte</span><span class="item-price">310 <small>TL</small></span></div></div>
@@ -380,7 +384,7 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 
 
 </div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
-<section class="category" id="kahve"><div class="category-head"><div><h2>Coffee<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M17 28h57l-5 37H26z"/><path d="M74 36c27-8 27 27 0 24"/><path d="M33 18c-7-8 8-11 2-18M52 18c-7-8 8-11 2-18"/></svg></div><div class="items">
+<section class="category" id="kahve"><div class="category-head"><div><h2><span class="heading-label">Coffee<em>.</em></span></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M17 28h57l-5 37H26z"/><path d="M74 36c27-8 27 27 0 24"/><path d="M33 18c-7-8 8-11 2-18M52 18c-7-8 8-11 2-18"/></svg></div><div class="items">
 
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M24 18h48l-6 45H30z"/><path d="M72 27c20-5 21 21 0 20"/><path d="M29 30h39"/><path d="M39 10l-5-6m22 7 4-7"/><path d="M36 42c9 6 20 6 28 0"/></svg></div><div class="item-meta"><span class="item-name">Filter Coffee</span><span class="item-price">180 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M25 16h48l-6 47H31z"/><path d="M73 25c21-6 22 22 0 21"/><path d="M38 28l-4 7m20-7-4 7"/><path d="M38 47c7 5 17 5 24 0"/></svg></div><div class="item-meta"><span class="item-name">Americano</span><span class="item-price">200 <small>TL</small></span></div></div>
@@ -396,7 +400,7 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 </div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
 
 
-<section class="category" id="cay"><div class="category-head"><div><h2>Tea<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M28 18c-8 16-12 24-12 34a34 34 0 0 0 68 0c0-10-4-18-12-34z"/><path d="M38 48c5 7 19 7 24 0"/><path d="M48 36v5m12-5v5"/></svg></div><div class="items">
+<section class="category" id="cay"><div class="category-head"><div><h2><span class="heading-label">Tea<em>.</em></span></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M28 18c-8 16-12 24-12 34a34 34 0 0 0 68 0c0-10-4-18-12-34z"/><path d="M38 48c5 7 19 7 24 0"/><path d="M48 36v5m12-5v5"/></svg></div><div class="items">
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M18 25h53l-5 34H25z"/><path d="M71 31c24-7 25 23 0 21"/><path d="M34 16c-7-8 8-10 2-16m19 16c-7-8 8-10 2-16"/><path d="M27 62h42"/></svg></div><div class="item-meta"><span class="item-name">Siyah Çay</span><span class="item-price">50 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M18 25h53l-5 34H25z"/><path d="M71 31c24-7 25 23 0 21"/><path d="M34 16c-7-8 8-10 2-16m19 16c-7-8 8-10 2-16"/><path d="M27 62h42"/></svg></div><div class="item-meta"><span class="item-name">Baharat Çayı</span><span class="item-price">180 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M18 25h53l-5 34H25z"/><path d="M71 31c24-7 25 23 0 21"/><path d="M34 16c-7-8 8-10 2-16m19 16c-7-8 8-10 2-16"/><path d="M27 62h42"/></svg></div><div class="item-meta"><span class="item-name">Harman Bitki Çayı</span><span class="item-price">180 <small>TL</small></span></div></div>
@@ -405,7 +409,7 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M18 25h53l-5 34H25z"/><path d="M71 31c24-7 25 23 0 21"/><path d="M34 16c-7-8 8-10 2-16m19 16c-7-8 8-10 2-16"/><path d="M27 62h42"/></svg></div><div class="item-meta"><span class="item-name">Hibisküs Çayı</span><span class="item-price">180 <small>TL</small></span></div></div>
 
 </div><p class="empty-state">Bu aramayla eşleşen içecek yok.</p></section>
-<section class="category" id="soft"><div class="category-head"><div><h2>SOFT DRINKS<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M25 17h50l-6 54H31z"/><path d="M75 29c20-7 20 21 0 22"/><path d="M39 7l-4-5m27 6 4-6"/><path d="M43 38l-4 7m20-7 4 7"/></svg></div><div class="items">
+<section class="category" id="soft"><div class="category-head"><div><h2><span class="heading-label">SOFT DRINKS<em>.</em></span></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M25 17h50l-6 54H31z"/><path d="M75 29c20-7 20 21 0 22"/><path d="M39 7l-4-5m27 6 4-6"/><path d="M43 38l-4 7m20-7 4 7"/></svg></div><div class="items">
 
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M18 25h53l-5 34H25z"/><path d="M71 31c24-7 25 23 0 21"/><path d="M34 16c-7-8 8-10 2-16m19 16c-7-8 8-10 2-16"/><path d="M27 62h42"/></svg></div><div class="item-meta"><span class="item-name">Soda</span><span class="item-price">100 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M24 18h48l-6 45H30z"/><path d="M72 27c20-5 21 21 0 20"/><path d="M29 30h39"/><path d="M39 10l-5-6m22 7 4-7"/><path d="M36 42c9 6 20 6 28 0"/></svg></div><div class="item-meta"><span class="item-name">Churchill</span><span class="item-price">130 <small>TL</small></span></div></div>
@@ -414,7 +418,7 @@ body{ text-shadow:0 1px 2px rgba(0,0,0,.22); }
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M27 17h45l-5 46H32z"/><path d="M72 27c19-5 20 20 0 20"/><path d="M38 8l-5-5m24 6 5-6"/><path d="M39 37h21"/></svg></div><div class="item-meta"><span class="item-name">Sıcak Çikolata</span><span class="item-price">220 <small>TL</small></span> <span class="sold-out">SOLD OUT</span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M25 18h49l-7 45H32z"/><path d="M74 28c20-6 21 21 0 20"/><path d="M38 8c-5 6-5 10 0 14m18-14c-5 6-5 10 0 14"/></svg></div><div class="item-meta"><span class="item-name">Salep</span><span class="item-price">200 <small>TL</small></span> <span class="sold-out">SOLD OUT</span></div></div>
 </div><p class="empty-state">Bu aramayla eşleşen ürün yok.</p></section>
-<section class="category" id="ekstra"><div class="category-head"><div><h2>Extras<em>.</em></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M19 25h58l-6 44H26z"/><path d="M77 33c22-7 22 25 0 24"/><path d="M36 16l-5-9m24 9 3-11m13 16 9-8"/></svg></div><div class="items">
+<section class="category" id="ekstra"><div class="category-head"><div><h2><span class="heading-label">Extras<em>.</em></span></h2></div></div><div class="doodle"><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M19 25h58l-6 44H26z"/><path d="M77 33c22-7 22 25 0 24"/><path d="M36 16l-5-9m24 9 3-11m13 16 9-8"/></svg></div><div class="items">
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M25 16h48l-6 47H31z"/><path d="M73 25c21-6 22 22 0 21"/><path d="M38 28l-4 7m20-7-4 7"/><path d="M38 47c7 5 17 5 24 0"/></svg></div><div class="item-meta"><span class="item-name">+ Ice</span><span class="item-price">20 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M27 17h45l-5 46H32z"/><path d="M72 27c19-5 20 20 0 20"/><path d="M38 8l-5-5m24 6 5-6"/><path d="M39 37h21"/></svg></div><div class="item-meta"><span class="item-name">+ Espresso</span><span class="item-price">50 <small>TL</small></span></div></div>
 <div class="item"><div class="item-art"><svg viewBox="0 0 100 70" aria-hidden="true"><path d="M25 18h49l-7 45H32z"/><path d="M74 28c20-6 21 21 0 20"/><path d="M38 8c-5 6-5 10 0 14m18-14c-5 6-5 10 0 14"/></svg></div><div class="item-meta"><span class="item-name">+ Oat / Almond Milk</span><span class="item-price">70 <small>TL</small></span></div></div>
