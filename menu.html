@@ -3,49 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#142019">
+<meta name="theme-color" content="#f7edda">
 <meta name="description" content="LURK Coffee & Matcha menüsü. Kahve, matcha, çay ve özel içecekler.">
 <title>MENU — LURK.</title>
 <link rel="icon" type="image/svg+xml" href="/assets/lurk-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#142019;--panel:#1d2c23;--panel2:#24362b;--cream:#f1eadb;--muted:#a9b7aa;--lime:#c1df62;--orange:#f16a43;--line:rgba(241,234,219,.17);--mono:'DM Mono',monospace;--sans:'DM Sans',Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:112px}body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans)}
-a{color:inherit;text-decoration:none}.shell{width:min(1120px,calc(100% - 44px));margin:auto}
-.topline{height:34px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase}
-header{height:88px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
-.logo{display:block;width:120px;height:auto;filter:invert(1)}.header-note{font:10px var(--mono);letter-spacing:.13em;color:var(--muted)}
-.hero{padding:72px 0 56px;position:relative;overflow:hidden}
-.kicker{font:10px var(--mono);letter-spacing:.16em;color:var(--lime);text-transform:uppercase}
-.hero h1{font-size:clamp(76px,14vw,160px);line-height:.78;letter-spacing:-.105em;margin:30px 0 25px;font-weight:900}
+:root{--bg:#f7edda;--panel:#fff8eb;--panel2:#f1dfc4;--cream:#142d20;--muted:#66715e;--lime:#c4df55;--orange:#f04d1d;--line:#d5b998;--mono:'DM Mono',monospace;--sans:'Nunito Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--sans);background-image:radial-gradient(ellipse at 0% 2%,rgba(240,77,29,.16) 0 9%,transparent 9.2%),radial-gradient(ellipse at 100% 34%,rgba(240,77,29,.12) 0 8%,transparent 8.2%),radial-gradient(ellipse at 0% 88%,rgba(240,77,29,.10) 0 7%,transparent 7.2%)}
+a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 44px));margin:auto}
+.topline{height:34px;display:flex;align-items:center;justify-content:space-between;color:#64705d;font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase}
+header{height:86px;display:flex;align-items:center;justify-content:center;position:relative;border-bottom:1px solid rgba(20,45,32,.15)}
+.logo{display:block;width:150px;height:auto}.header-note{position:absolute;right:0;font:10px var(--mono);letter-spacing:.13em;color:#64705d}
+.hero{padding:50px 0 35px;position:relative;text-align:center;overflow:hidden}
+.kicker{font:10px var(--mono);letter-spacing:.18em;color:var(--orange);text-transform:uppercase;font-weight:500}
+.hero h1{font-size:clamp(86px,17vw,180px);line-height:.76;letter-spacing:-.105em;margin:18px 0 18px;font-weight:1000;text-transform:lowercase;color:#142d20}
 .hero h1 span{color:var(--orange);font-family:Georgia,serif;font-weight:400;font-style:italic;letter-spacing:-.09em}
-.hero-bottom{display:flex;align-items:end;justify-content:space-between;gap:24px}
-.hero-bottom p{max-width:360px;margin:0;color:var(--muted);font-size:14px;line-height:1.6}
-.hero-stamp{width:86px;height:86px;border:1px solid var(--lime);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--lime);font:9px/1.5 var(--mono);letter-spacing:.08em;transform:rotate(10deg)}
-.nav-wrap{position:sticky;top:0;z-index:20;background:rgba(20,32,25,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.category-nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:14px 0}.category-nav::-webkit-scrollbar{display:none}
-.category-nav a{flex:0 0 auto;border:1px solid var(--line);border-radius:30px;padding:11px 16px;font:10px var(--mono);letter-spacing:.08em;color:var(--muted);transition:.2s}
-.category-nav a:hover,.category-nav a:focus-visible{background:var(--lime);border-color:var(--lime);color:var(--bg)}
-.menu-content{padding:42px 0 90px}
-.category{padding:34px 0 48px;border-bottom:1px solid var(--line);scroll-margin-top:90px}
-.category-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:22px}
-.category-index{font:10px var(--mono);letter-spacing:.14em;color:var(--lime);display:block;margin-bottom:12px}
-.category h2{font-size:clamp(36px,6vw,64px);line-height:.9;letter-spacing:-.075em;margin:0;font-weight:800}
-.category h2 em{font-family:Georgia,serif;font-weight:400;color:var(--orange)}
-.category-aside{font:9px var(--mono);letter-spacing:.1em;color:var(--muted);text-align:right}
-.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.item{min-height:94px;background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:19px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;transition:background .2s,border-color .2s,transform .2s}
-.item:hover{background:var(--panel2);border-color:rgba(193,223,98,.5);transform:translateY(-2px)}
-.item-name{font-size:14px;font-weight:700;letter-spacing:.005em}
-.item-price{white-space:nowrap;color:var(--lime);font-size:17px;font-weight:800;letter-spacing:-.03em}
-.item-price small{font-size:10px;font-weight:600;letter-spacing:0;margin-left:2px}
-.note{margin:22px 0 0;color:var(--muted);font:9px var(--mono);letter-spacing:.08em}
-footer{border-top:1px solid var(--line);padding:25px 0 34px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--muted);font:9px var(--mono);letter-spacing:.1em}
-footer img{width:80px;filter:invert(1)}
-@media(min-width:800px){.hero{padding-top:100px;padding-bottom:78px}.menu-content{padding-top:55px}.category{padding:45px 0 58px}.items{gap:13px}.item{min-height:106px;padding:22px 24px}.item-name{font-size:16px}.item-price{font-size:19px}}
-@media(max-width:520px){.shell{width:calc(100% - 32px)}header{height:72px}.logo{width:100px}.header-note{font-size:8px}.hero{padding:60px 0 42px}.hero h1{font-size:clamp(72px,19vw,100px);margin:27px 0 22px}.hero-bottom p{font-size:12px;max-width:250px}.hero-stamp{width:68px;height:68px;font-size:7px}.category-nav{margin-right:-16px;padding-right:16px}.category-nav a{padding:10px 13px;font-size:9px}.menu-content{padding:24px 0 60px}.category{padding:28px 0 34px}.category h2{font-size:40px}.category-aside{font-size:8px}.items{gap:8px}.item{min-height:86px;padding:14px 12px;border-radius:14px;align-items:flex-start;flex-direction:column;justify-content:center;gap:8px}.item-name{font-size:11px;line-height:1.2}.item-price{font-size:16px}.item-price small{font-size:9px}footer{font-size:7px}footer img{width:65px}}
+.hero-bottom{display:flex;align-items:center;justify-content:center;gap:20px}
+.hero-bottom p{max-width:410px;margin:0;color:#53604f;font-size:14px;line-height:1.55}
+.hero-stamp{width:70px;height:70px;border:1.5px solid var(--orange);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--orange);font:9px/1.35 var(--mono);letter-spacing:.08em;transform:rotate(-10deg)}
+.nav-wrap{position:sticky;top:0;z-index:20;background:rgba(247,237,218,.94);backdrop-filter:blur(14px);border-top:1px solid rgba(20,45,32,.15);border-bottom:1px solid rgba(20,45,32,.15)}
+.category-nav{display:flex;justify-content:center;gap:8px;overflow-x:auto;scrollbar-width:none;padding:13px 0}.category-nav::-webkit-scrollbar{display:none}
+.category-nav a{flex:0 0 auto;border:1.5px solid #173524;border-radius:30px;padding:10px 17px;font:700 10px var(--sans);letter-spacing:.02em;color:#173524;transition:.2s}
+.category-nav a:first-child,.category-nav a:hover,.category-nav a:focus-visible{background:#173524;border-color:#173524;color:#fff5e4}
+.menu-content{padding:24px 0 72px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.category{padding:23px 24px 25px;border:1.5px solid #c9a982;border-radius:25px;background:rgba(255,248,235,.88);scroll-margin-top:90px;position:relative;overflow:hidden}
+.category:nth-child(2){background:#ed4c1d;color:#fff4df;border-color:#ed4c1d}
+.category:nth-child(2) .category-index,.category:nth-child(2) .category-aside{color:#ffe4b9}
+.category:nth-child(2) .item{border-color:rgba(255,245,225,.28);border-bottom-color:rgba(255,245,225,.28)}
+.category:nth-child(2) .item-price{color:#fff16b}
+.category:nth-child(4){background:#173524;color:#fff4df;border-color:#173524}
+.category:nth-child(4) .category-index,.category:nth-child(4) .category-aside{color:#d2e76e}
+.category:nth-child(4) .item{border-color:rgba(255,245,225,.24);border-bottom-color:rgba(255,245,225,.24)}
+.category:nth-child(4) .item-price{color:#d8ed68}
+.category-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:17px}
+.category-index{font:9px var(--mono);letter-spacing:.14em;color:var(--orange);display:block;margin-bottom:8px}
+.category h2{font-size:clamp(35px,5vw,58px);line-height:.86;letter-spacing:-.075em;margin:0;font-weight:1000;text-transform:uppercase}
+.category h2 em{font-family:Georgia,serif;font-weight:400;color:var(--orange);text-transform:none}
+.category-aside{font:8px/1.5 var(--mono);letter-spacing:.1em;color:#77806b;text-align:right}
+.items{display:grid;grid-template-columns:1fr;gap:0}
+.item{min-height:54px;background:transparent;border:0;border-bottom:1px solid rgba(20,45,32,.15);border-radius:0;padding:9px 2px;display:flex;align-items:center;justify-content:space-between;gap:12px;transition:padding .2s}
+.item:last-child{border-bottom:0}.item:hover{padding-left:8px}
+.item-name{font-size:14px;font-weight:900;letter-spacing:-.01em}
+.item-price{white-space:nowrap;color:var(--orange);font-size:17px;font-weight:1000;letter-spacing:-.03em}
+.item-price small{font-size:10px;font-weight:800;letter-spacing:0;margin-left:2px}
+.note{margin:18px 0 0;color:var(--muted);font:9px var(--mono);letter-spacing:.08em}
+footer{border-top:1px solid rgba(20,45,32,.18);padding:22px 0 30px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#66715e;font:9px var(--mono);letter-spacing:.1em}
+footer img{width:80px}
+@media(min-width:900px){.hero{padding-top:65px;padding-bottom:45px}.menu-content{gap:18px}.category{padding:28px 30px 30px}.item{min-height:58px}.item-name{font-size:15px}.item-price{font-size:18px}}
+@media(max-width:650px){.shell{width:calc(100% - 28px)}header{height:72px}.logo{width:122px}.header-note{font-size:7px}.hero{padding:48px 0 30px}.hero h1{font-size:clamp(82px,23vw,124px);margin:20px 0}.hero-bottom p{font-size:12px;max-width:240px}.hero-stamp{width:58px;height:58px;font-size:7px}.category-nav{justify-content:flex-start;margin-right:-14px;padding-right:14px}.category-nav a{padding:9px 13px;font-size:9px}.menu-content{padding:18px 0 52px;grid-template-columns:1fr;gap:12px}.category{padding:21px 19px 22px;border-radius:21px}.category h2{font-size:44px}.item{min-height:52px}.item-name{font-size:13px}.item-price{font-size:16px}footer{font-size:7px}footer img{width:65px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -55,9 +63,9 @@ footer img{width:80px;filter:invert(1)}
   <header><a href="/" aria-label="LURK ana sayfa"><img class="logo" src="/assets/lurk-logo.svg" alt="LURK."></a><span class="header-note">THE MENU · 2026</span></header>
   <main>
     <section class="hero">
-      <span class="kicker">01 / TAKE A LOOK</span>
-      <h1>GOOD<br><span>taste.</span></h1>
-      <div class="hero-bottom"><p>Günün ritmine eşlik edecek bir kahve, matcha molası ya da LURK’a özgü bir şeyler. Seçim senin.</p><div class="hero-stamp">MADE<br>WITH<br>CARE ✳</div></div>
+      <span class="kicker">CAFÉ · MATCHA · DRINKS & MORE</span>
+      <h1>lurk<span>.</span></h1><div class="kicker" style="display:inline-block;background:#f04d1d;color:#fff5e4;border-radius:30px;padding:9px 25px;font:900 19px var(--sans);letter-spacing:.12em">MENÜ</div>
+      <div class="hero-bottom"><p>Kahveni seç, matcha molanı ver. LURK’un favorileri burada.</p><div class="hero-stamp">GOOD<br>MOOD<br>ONLY ✳</div></div>
     </section>
   </main>
 </div>
